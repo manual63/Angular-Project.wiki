@@ -1,0 +1,5 @@
+### Welcome to the Angular Project wiki!
+
+This project is related to the Quickly Setup AngularJS Project blog I posted. If you want to walk through the tutorial, please go read the blog. If you already have a good understanding of AngularJS, clone this repository and use it to get started and tweak as you need.
+
+
